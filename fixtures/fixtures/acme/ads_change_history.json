@@ -1,0 +1,129 @@
+{
+ "client_id": "acme",
+ "client_name": "Acme Outdoor Co",
+ "currency": "USD",
+ "timezone": "America/New_York",
+ "google_ads_customer_id": "123-456-7890",
+ "rows": [
+  {
+   "change_event_id": "acme-chg-0001",
+   "timestamp_utc": "2026-10-17T17:51:00Z",
+   "user_email": "ops@acme-agency.example",
+   "resource_type": "NEGATIVE_KEYWORD",
+   "resource_name": "Search - Competitor",
+   "change_type": "KEYWORD_ADDED",
+   "old_value": "",
+   "new_value": "cheap (PHRASE, negative)"
+  },
+  {
+   "change_event_id": "acme-chg-0002",
+   "timestamp_utc": "2026-10-20T15:20:00Z",
+   "user_email": "mara@acme-agency.example",
+   "resource_type": "CONVERSION_ACTION",
+   "resource_name": "Purchase",
+   "change_type": "ATTRIBUTION_MODEL",
+   "old_value": "LAST_CLICK",
+   "new_value": "DATA_DRIVEN"
+  },
+  {
+   "change_event_id": "acme-chg-0003",
+   "timestamp_utc": "2026-10-22T09:01:00Z",
+   "user_email": "ops@acme-agency.example",
+   "resource_type": "NEGATIVE_KEYWORD",
+   "resource_name": "Search - Generic",
+   "change_type": "KEYWORD_ADDED",
+   "old_value": "",
+   "new_value": "cheap (PHRASE, negative)"
+  },
+  {
+   "change_event_id": "acme-chg-0004",
+   "timestamp_utc": "2026-10-22T11:19:00Z",
+   "user_email": "ops@acme-agency.example",
+   "resource_type": "KEYWORD",
+   "resource_name": "Search - Generic",
+   "change_type": "KEYWORD_PAUSED",
+   "old_value": "ENABLED",
+   "new_value": "PAUSED"
+  },
+  {
+   "change_event_id": "acme-chg-0005",
+   "timestamp_utc": "2026-10-29T09:06:00Z",
+   "user_email": "ops@acme-agency.example",
+   "resource_type": "AD_GROUP",
+   "resource_name": "Search - Brand",
+   "change_type": "CPC_BID",
+   "old_value": "0.80",
+   "new_value": "0.85"
+  },
+  {
+   "change_event_id": "acme-chg-0006",
+   "timestamp_utc": "2026-11-02T11:39:00Z",
+   "user_email": "ops@acme-agency.example",
+   "resource_type": "AD_GROUP",
+   "resource_name": "Search - Brand",
+   "change_type": "CPC_BID",
+   "old_value": "0.80",
+   "new_value": "0.85"
+  },
+  {
+   "change_event_id": "acme-chg-0007",
+   "timestamp_utc": "2026-11-04T14:20:00Z",
+   "user_email": "ops@acme-agency.example",
+   "resource_type": "NEGATIVE_KEYWORD",
+   "resource_name": "Search - Brand",
+   "change_type": "KEYWORD_ADDED",
+   "old_value": "",
+   "new_value": "cheap (PHRASE, negative)"
+  },
+  {
+   "change_event_id": "acme-chg-0008",
+   "timestamp_utc": "2026-11-17T08:22:00Z",
+   "user_email": "ops@acme-agency.example",
+   "resource_type": "AD",
+   "resource_name": "Search - Brand",
+   "change_type": "AD_COPY",
+   "old_value": "old description",
+   "new_value": "new description"
+  },
+  {
+   "change_event_id": "acme-chg-0009",
+   "timestamp_utc": "2026-11-25T11:02:00Z",
+   "user_email": "joe@acme-agency.example",
+   "resource_type": "AD",
+   "resource_name": "Brand RSA #3",
+   "change_type": "AD_COPY",
+   "old_value": "Headline 2: 'Gear for the Trail'",
+   "new_value": "Headline 2: 'Black Friday Gear Deals'"
+  },
+  {
+   "change_event_id": "acme-chg-0010",
+   "timestamp_utc": "2026-12-01T14:05:00Z",
+   "user_email": "joe@acme-agency.example",
+   "resource_type": "CAMPAIGN",
+   "resource_name": "Search - Generic",
+   "change_type": "BIDDING_STRATEGY",
+   "old_value": "TARGET_CPA (target 30.00)",
+   "new_value": "MAXIMIZE_CLICKS"
+  },
+  {
+   "change_event_id": "acme-chg-0011",
+   "timestamp_utc": "2026-12-02T09:30:00Z",
+   "user_email": "mara@acme-agency.example",
+   "resource_type": "CAMPAIGN_BUDGET",
+   "resource_name": "Search - Brand",
+   "change_type": "DAILY_BUDGET",
+   "old_value": "300.00",
+   "new_value": "220.00"
+  },
+  {
+   "change_event_id": "acme-chg-0012",
+   "timestamp_utc": "2026-12-04T10:15:00Z",
+   "user_email": "joe@acme-agency.example",
+   "resource_type": "NEGATIVE_KEYWORD",
+   "resource_name": "Search - Generic",
+   "change_type": "KEYWORD_ADDED",
+   "old_value": "",
+   "new_value": "free (BROAD, negative)"
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "client_id": "initech",
+ "client_name": "Initech Supplies",
+ "currency": "USD",
+ "timezone": "America/New_York",
+ "google_ads_customer_id": "555-010-2030",
+ "ga4_property": "properties/630003",
+ "data_start": "2026-10-12",
+ "data_end": "2026-12-06"
+}

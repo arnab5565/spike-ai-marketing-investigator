@@ -1,0 +1,99 @@
+{
+ "client_id": "globex",
+ "client_name": "Globex Software",
+ "currency": "USD",
+ "timezone": "America/New_York",
+ "google_ads_customer_id": "987-654-3210",
+ "rows": [
+  {
+   "change_event_id": "globex-chg-0001",
+   "timestamp_utc": "2026-10-17T17:13:00Z",
+   "user_email": "ops@globex-agency.example",
+   "resource_type": "NEGATIVE_KEYWORD",
+   "resource_name": "Search - Generic",
+   "change_type": "KEYWORD_ADDED",
+   "old_value": "",
+   "new_value": "cheap (PHRASE, negative)"
+  },
+  {
+   "change_event_id": "globex-chg-0002",
+   "timestamp_utc": "2026-10-20T08:21:00Z",
+   "user_email": "ops@globex-agency.example",
+   "resource_type": "NEGATIVE_KEYWORD",
+   "resource_name": "Search - Generic",
+   "change_type": "KEYWORD_ADDED",
+   "old_value": "",
+   "new_value": "cheap (PHRASE, negative)"
+  },
+  {
+   "change_event_id": "globex-chg-0003",
+   "timestamp_utc": "2026-10-29T17:24:00Z",
+   "user_email": "ops@globex-agency.example",
+   "resource_type": "NEGATIVE_KEYWORD",
+   "resource_name": "Search - Brand",
+   "change_type": "KEYWORD_ADDED",
+   "old_value": "",
+   "new_value": "cheap (PHRASE, negative)"
+  },
+  {
+   "change_event_id": "globex-chg-0004",
+   "timestamp_utc": "2026-11-04T14:59:00Z",
+   "user_email": "ops@globex-agency.example",
+   "resource_type": "NEGATIVE_KEYWORD",
+   "resource_name": "Search - Brand",
+   "change_type": "KEYWORD_ADDED",
+   "old_value": "",
+   "new_value": "cheap (PHRASE, negative)"
+  },
+  {
+   "change_event_id": "globex-chg-0005",
+   "timestamp_utc": "2026-11-16T13:41:00Z",
+   "user_email": "ops@globex-agency.example",
+   "resource_type": "AD_GROUP",
+   "resource_name": "Search - Generic",
+   "change_type": "CPC_BID",
+   "old_value": "0.80",
+   "new_value": "0.85"
+  },
+  {
+   "change_event_id": "globex-chg-0006",
+   "timestamp_utc": "2026-11-18T08:40:00Z",
+   "user_email": "ops@globex-agency.example",
+   "resource_type": "AD_GROUP",
+   "resource_name": "Search - Generic",
+   "change_type": "CPC_BID",
+   "old_value": "0.80",
+   "new_value": "0.85"
+  },
+  {
+   "change_event_id": "globex-chg-0007",
+   "timestamp_utc": "2026-11-20T13:40:00Z",
+   "user_email": "li@globex-agency.example",
+   "resource_type": "CAMPAIGN",
+   "resource_name": "Search - Generic",
+   "change_type": "BIDDING_STRATEGY_TARGET",
+   "old_value": "TARGET_CPA (target 45.00)",
+   "new_value": "TARGET_CPA (target 42.00)"
+  },
+  {
+   "change_event_id": "globex-chg-0008",
+   "timestamp_utc": "2026-12-01T08:12:00Z",
+   "user_email": "li@globex-agency.example",
+   "resource_type": "CONVERSION_ACTION",
+   "resource_name": "Purchase (Trial Start)",
+   "change_type": "COUNTING_TYPE",
+   "old_value": "MANY_PER_CLICK",
+   "new_value": "ONE_PER_CLICK"
+  },
+  {
+   "change_event_id": "globex-chg-0009",
+   "timestamp_utc": "2026-12-01T10:40:00Z",
+   "user_email": "sam@globex-agency.example",
+   "resource_type": "AD",
+   "resource_name": "Generic RSA #1, #2 (final URL)",
+   "change_type": "FINAL_URL",
+   "old_value": "https://globex.example/pricing",
+   "new_value": "https://globex.example/pricing-v2"
+  }
+ ]
+}

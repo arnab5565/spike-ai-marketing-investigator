@@ -1,0 +1,10 @@
+{
+ "client_id": "globex",
+ "client_name": "Globex Software",
+ "currency": "USD",
+ "timezone": "America/New_York",
+ "google_ads_customer_id": "987-654-3210",
+ "ga4_property": "properties/520002",
+ "data_start": "2026-10-12",
+ "data_end": "2026-12-06"
+}

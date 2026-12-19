@@ -1,0 +1,10 @@
+{
+ "client_id": "acme",
+ "client_name": "Acme Outdoor Co",
+ "currency": "USD",
+ "timezone": "America/New_York",
+ "google_ads_customer_id": "123-456-7890",
+ "ga4_property": "properties/410001",
+ "data_start": "2026-10-12",
+ "data_end": "2026-12-06"
+}

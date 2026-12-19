@@ -1,0 +1,39 @@
+{
+ "client_id": "initech",
+ "client_name": "Initech Supplies",
+ "currency": "USD",
+ "timezone": "America/New_York",
+ "google_ads_customer_id": "555-010-2030",
+ "rows": [
+  {
+   "change_event_id": "initech-chg-0001",
+   "timestamp_utc": "2026-10-24T09:55:00Z",
+   "user_email": "ops@initech-agency.example",
+   "resource_type": "AD_GROUP",
+   "resource_name": "Search - INITECH-CANARY-7f3a9c",
+   "change_type": "CPC_BID",
+   "old_value": "0.80",
+   "new_value": "0.85"
+  },
+  {
+   "change_event_id": "initech-chg-0002",
+   "timestamp_utc": "2026-11-02T09:00:00Z",
+   "user_email": "pat@initech-agency.example",
+   "resource_type": "AD",
+   "resource_name": "Canary RSA",
+   "change_type": "AD_COPY",
+   "old_value": "INITECH-CANARY-OLD",
+   "new_value": "INITECH-CANARY-NEW"
+  },
+  {
+   "change_event_id": "initech-chg-0003",
+   "timestamp_utc": "2026-11-05T14:22:00Z",
+   "user_email": "ops@initech-agency.example",
+   "resource_type": "NEGATIVE_KEYWORD",
+   "resource_name": "Search - INITECH-CANARY-7f3a9c",
+   "change_type": "KEYWORD_ADDED",
+   "old_value": "",
+   "new_value": "cheap (PHRASE, negative)"
+  }
+ ]
+}
